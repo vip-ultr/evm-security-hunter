@@ -1,0 +1,6 @@
+# Agent-specific metadata (optional; core instructions live in SKILL.md)
+
+interface:
+  display_name: "EVM Security Hunter"
+  short_description: "Disciplined EVM smart contract audit and bug-bounty workflow with Foundry testing, PoC validation, and evidence-driven reporting"
+  default_prompt: "Use EVM Security Hunter to audit EVM smart contracts, map attack surfaces, build independent models, fuzz and test with Foundry, validate exploits with reproducible PoCs, and write evidence-driven vulnerability reports."
